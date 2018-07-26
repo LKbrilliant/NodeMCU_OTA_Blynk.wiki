@@ -3,4 +3,4 @@
 
 Use the basic_OTA.ino as the base code and develop on top of it. 
 
-**Connamds in the basic_OTA.ino must be included in every update. Otherwise, OTA function will not be available after the upload** 
+**Commands in the basic_OTA.ino must be included in every update. Otherwise, OTA function will not be available after the upload** 
